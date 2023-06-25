@@ -163,10 +163,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f878b922110886b0",
+  "active": "6cc84ef570321c77",
   "lastOpenFiles": [
-    "Home.md",
+    "3D Models/DFR0287 Case 3466.jpeg.md",
     "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
+    "Documentation/dfr0287/DFR0287pinout.png.md",
+    "Home.md",
     "images/sensors/kit0150/KIT0150-family.jpg",
     "images/sensors/kit0150/KIT0150-family.jpg.md",
     "images/Untitled",
@@ -174,9 +176,7 @@
     "Sensors/images",
     "Untitled.md",
     "Sensors",
-    "3D Models/DFR0287 Case 3466.jpeg.md",
     "3D Models",
-    "Documentation/dfr0287/DFR0287pinout.png.md",
     "Documentation/dfr0287",
     "Documentation",
     "images/metro328/Adafruit+Metrol_v2_0.pdf",
