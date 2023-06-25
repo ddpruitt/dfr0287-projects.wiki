@@ -1,6 +1,6 @@
   
 
-<img src="../images/sensors/kit0150/KIT0150-family.jpg" alt="KIT0150" width="500"/>
+<img src="./images/sensors/kit0150/KIT0150-family.jpg" alt="KIT0150" width="500"/>
 
   
 
