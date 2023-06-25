@@ -165,6 +165,11 @@
   },
   "active": "6cc84ef570321c77",
   "lastOpenFiles": [
+    "3D Models/DFR0287 Case 3466.jpeg.md",
+    "3D Models",
+    "Documentation/dfr0287/DFR0287pinout.png.md",
+    "Documentation/dfr0287",
+    "Documentation",
     "images/metro328/Adafruit+Metrol_v2_0.pdf",
     "images/metro328/2488-09.jpg",
     "images/metro328",
@@ -177,10 +182,6 @@
     "images/Sensors/Temperature/LM35/LM35 Schematic.pdf",
     "images/Sensors/Temperature/LM35/DFR0023_Datasheet.pdf",
     "images/Sensors/Temperature/LM35/DFR0023.jpg",
-    "images/Sensors/Temperature/LM35",
-    "images/Sensors/Temperature/DHT11/Temperature_and_Humidity_Sensor.jpg",
-    "images/Sensors/Temperature/DHT11",
-    "images/Sensors/Temperature",
-    "images/Sensors"
+    "images/Sensors/Temperature/DHT11/Temperature_and_Humidity_Sensor.jpg"
   ]
 }

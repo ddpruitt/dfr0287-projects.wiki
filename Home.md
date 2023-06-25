@@ -6,7 +6,7 @@ Projects with DFRobot's Gravity LCD12864 Shield for Arduino.
 
   
 
-<img src="Documentation/dfr0287/DFR0287_pic.JPG" alt="DFR0287" width="200"/>
+<img src="images/dfr0287/DFR0287_pic.JPG" alt="DFR0287" width="200"/>
 
   
   
@@ -37,7 +37,7 @@ https://wiki.dfrobot.com/LCD12864_Shield_SKU_DFR0287
 
   
 
-![DFR0287](./Documentation/dfr0287/DFR0287pinout.png)
+![DFR0287](./images/dfr0287/DFR0287pinout.png)
 
   
 
