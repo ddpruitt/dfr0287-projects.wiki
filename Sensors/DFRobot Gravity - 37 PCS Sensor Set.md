@@ -1,6 +1,6 @@
   
 
-![DFRobot KIT0150](/images/sensors/kit0150/KIT0150-family.jpg)
+![DFRobot KIT0150](images/sensors/kit0150/KIT0150-family.jpg)
 
 
 [DFRobot KIT0150](https://www.dfrobot.com/product-1912.html) contains the following sensors:
