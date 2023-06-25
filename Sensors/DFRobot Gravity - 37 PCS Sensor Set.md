@@ -1,8 +1,7 @@
   
 
-<img src="images/kit0150/KIT0150-family.jpg" alt="KIT0150" width="500"/>
+![](KIT0150-family.jpg)
 
-  
 
 [KIT0150](https://www.dfrobot.com/product-1912.html) contatains the following sensors:
 
