@@ -163,13 +163,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6cc84ef570321c77",
+  "active": "f878b922110886b0",
   "lastOpenFiles": [
     "Home.md",
     "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
-    "images/kit0150/KIT0150-family.jpg.md",
-    "images/kit0150",
-    "Sensors/images/kit0150/KIT0150-family.jpg",
+    "images/sensors/kit0150/KIT0150-family.jpg",
+    "images/sensors/kit0150/KIT0150-family.jpg.md",
+    "images/Untitled",
+    "images/sensors/kit0150",
     "Sensors/images",
     "Untitled.md",
     "Sensors",
@@ -182,7 +183,6 @@
     "images/metro328/2488-09.jpg",
     "images/metro328",
     "Sensors/images/kit0150",
-    "images/dfr0287/LCD12864 Shield V1.1 SCH.pdf",
     "images/dfr0287/DFR0287_pic.JPG",
     "images/dfr0287/DFR0287pinout.png",
     "images/sensors/Temperature/LM35/DFR0023.jpg",
