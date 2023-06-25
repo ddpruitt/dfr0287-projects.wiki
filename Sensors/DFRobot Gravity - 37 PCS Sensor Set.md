@@ -19,7 +19,7 @@
 
 * Gravity: Analog Grayscale Sensor For Arduino  [DFR0022]
 
-* Gravity: Analog LM35 Temperature Sensor For Arduino  [DFR0023](Sensors/Temperature/DFR0023-LM35)
+* Gravity: Analog LM35 Temperature Sensor For Arduino  [DFR0023](DFR0023-LM35)
 
 * Gravity: Analog Ambient Light Sensor For Arduino  [DFR0026]
 
