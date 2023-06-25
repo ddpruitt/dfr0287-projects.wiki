@@ -21,7 +21,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
                 "mode": "source",
                 "source": false
               }
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -142,7 +142,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md"
               }
             }
           }
@@ -163,8 +163,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6cc84ef570321c77",
+  "active": "f878b922110886b0",
   "lastOpenFiles": [
+    "Home.md",
+    "Sensors/DFRobot Gravity - 37 PCS Sensor Set.md",
+    "Untitled.md",
+    "Sensors",
     "3D Models/DFR0287 Case 3466.jpeg.md",
     "3D Models",
     "Documentation/dfr0287/DFR0287pinout.png.md",
@@ -173,15 +177,14 @@
     "images/metro328/Adafruit+Metrol_v2_0.pdf",
     "images/metro328/2488-09.jpg",
     "images/metro328",
-    "images/kit0150/KIT0150-family.jpg",
-    "images/kit0150",
+    "images/sensors/kit0150/KIT0150-family.jpg",
+    "images/sensors/kit0150",
     "images/dfr0287/LCD12864 Shield V1.1 SCH.pdf",
     "images/dfr0287/DFR0287_pic.JPG",
     "images/dfr0287/DFR0287pinout.png",
     "images/dfr0287",
-    "images/Sensors/Temperature/LM35/LM35 Schematic.pdf",
-    "images/Sensors/Temperature/LM35/DFR0023_Datasheet.pdf",
-    "images/Sensors/Temperature/LM35/DFR0023.jpg",
-    "images/Sensors/Temperature/DHT11/Temperature_and_Humidity_Sensor.jpg"
+    "images/sensors/Temperature/LM35/LM35 Schematic.pdf",
+    "images/sensors/Temperature/LM35/DFR0023.jpg",
+    "images/sensors/Temperature/DHT11/Temperature_and_Humidity_Sensor.jpg"
   ]
 }
